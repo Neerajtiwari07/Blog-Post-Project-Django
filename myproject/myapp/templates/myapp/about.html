@@ -1,0 +1,18 @@
+{% extends 'myapp/base.html' %}
+{% load static %}
+{% block content %}
+<div class="container">
+    <h1 class="text-center bg-primary text-white">Welcome MindScape</h1>
+    <div class="row">
+        <div class="col-6">
+            <img src="{% static 'myapp/Images/t1.jpg' %}" alt="Hi!" class="img-fluid"/>
+
+        </div>
+
+        <div class="col-6">
+            Tata Consultancy Services (TCS) is an Indian multinational technology company specializing in information technology services and consulting. Headquartered in Mumbai, it is a part of the Tata Group and operates
+        </div>
+
+    </div>
+</div>
+{% endblock %}

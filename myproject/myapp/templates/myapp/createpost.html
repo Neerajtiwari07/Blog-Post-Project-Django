@@ -1,0 +1,12 @@
+{% extends 'myapp/base.html' %}
+{% block content %}
+<h1>welcome to Create Your Post</h1>
+<div class="container">
+    <form method="post" action="" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{cp.as_p}}
+<input type="submit" value="Create Post">
+    </form>
+
+</div>
+{% endblock %}
